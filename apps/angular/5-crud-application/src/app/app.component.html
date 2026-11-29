@@ -1,0 +1,7 @@
+@for (todo of todos(); track todo.id) {
+    <div class="todo">
+        <span>{{ todo.title }}</span>
+        <button (click)="update(todo)">Update</button>
+        <button (click)="delete(todo)">Delete</button>
+    </div>
+}
